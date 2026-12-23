@@ -121,4 +121,6 @@ chmod +x /etc/zabbix/alertscripts/wechat.py
 
 License
 ---
-[996ICU License](LICENSE)  
+[MIT License](LICENSE)
+
+本项目中由火星小刘（[X-Mars](https://github.com/X-Mars)）拥有版权并有权授权的原创代码和文档采用 MIT 许可证，允许免费使用（含商业使用）、修改和分发；复制或分发软件的全部或实质性部分时，须保留原版权声明及许可声明。第三方贡献、图片、商标等仍受其原有许可条款约束，不因本次变更而被重新授权。此前按 996 License 分发的版本所获许可不受本次变更影响。
